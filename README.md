@@ -137,6 +137,8 @@ npm run dev
 * Backend: Render / Railway
 * Frontend: Vercel / Netlify
 
+https://chat-app-gamma-two-94.vercel.app/
+
 ---
 
 ## 👨‍💻 Author
