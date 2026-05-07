@@ -141,8 +141,8 @@ npm run dev
 
 ## 👨‍💻 Author
 
-**Bibek Bhandari**
-CSE Student | MERN Developer
+**SUJAN POKHREL**
+AIML STUDENT | MERN Developer
 
 ---
 
