@@ -83,8 +83,8 @@ CLOUDINARY_API_SECRET=your_api_secret
 ### 1. Clone the repo
 
 ```
-git clone https://github.com/Bibek1008/ChatApp.git
-cd ChatApp
+git clone https://github.com/sujjann22/CHATAPP.git
+cd CHATAPP
 ```
 
 ### 2. Install dependencies
